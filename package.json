@@ -10,7 +10,7 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest",
-    "test:live": "LIVE_TESTS=1 vitest run --dir tests/live",
+    "test:live": "LIVE_TESTS=1 vitest run tests/live",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "data:fetch": "tsx scripts/fetch-candles.ts",
