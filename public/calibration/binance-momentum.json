@@ -1,0 +1,242 @@
+{
+  "venue": "binance",
+  "strategy": "momentum",
+  "generatedAt": "2026-12-29T19:47:23.448Z",
+  "window": {
+    "from": "2024-04-04T00:00:00.000Z",
+    "split": "2025-11-25T00:00:00.000Z",
+    "to": "2026-12-29T00:00:00.000Z",
+    "bars": 1000
+  },
+  "criteria": {
+    "minTrades": 4,
+    "minSharpe": 0.5,
+    "trainFraction": 0.6
+  },
+  "verdict": "recommended",
+  "recommendedParams": {
+    "basket": "BTCUSDT,ETHUSDT,SOLUSDT",
+    "lookbackDays": 60,
+    "rebalanceHours": 24,
+    "allocPct": 95,
+    "driftThresholdPct": 10,
+    "minScore": 0.3,
+    "switchMarginPct": 0
+  },
+  "outOfSample": {
+    "totalReturn": 0.23035649859961738,
+    "sharpe": 0.7706255987908559,
+    "maxDrawdown": 0.11271663313703595,
+    "trades": 34,
+    "feesPaid": 0.6688354836077,
+    "stressedReturn": 0.21382808337817782
+  },
+  "benchmark": {
+    "buyAndHoldOosReturn": -0.45258541951947795
+  },
+  "initialQuote": "20",
+  "takerFee": "0.001",
+  "candidates": [
+    {
+      "params": {
+        "basket": "BTCUSDT,ETHUSDT,SOLUSDT",
+        "lookbackDays": 60,
+        "rebalanceHours": 24,
+        "allocPct": 95,
+        "driftThresholdPct": 10,
+        "minScore": 0.3,
+        "switchMarginPct": 0
+      },
+      "recommended": true,
+      "reasons": [],
+      "oos": {
+        "totalReturn": 0.23035649859961738,
+        "sharpe": 0.7706255987908559,
+        "maxDrawdown": 0.11271663313703595,
+        "trades": 34
+      },
+      "is": {
+        "totalReturn": 0.5936512920609842,
+        "sharpe": 1.011116523797072
+      }
+    },
+    {
+      "params": {
+        "basket": "BTCUSDT,ETHUSDT,SOLUSDT",
+        "lookbackDays": 30,
+        "rebalanceHours": 24,
+        "allocPct": 95,
+        "driftThresholdPct": 10,
+        "minScore": 0,
+        "switchMarginPct": 25
+      },
+      "recommended": true,
+      "reasons": [],
+      "oos": {
+        "totalReturn": 0.20775699056511177,
+        "sharpe": 0.6026375797001845,
+        "maxDrawdown": 0.25997715089610607,
+        "trades": 42
+      },
+      "is": {
+        "totalReturn": 0.04109351641822956,
+        "sharpe": 0.27271362095093143
+      }
+    },
+    {
+      "params": {
+        "basket": "BTCUSDT,ETHUSDT,SOLUSDT",
+        "lookbackDays": 30,
+        "rebalanceHours": 24,
+        "allocPct": 95,
+        "driftThresholdPct": 10,
+        "minScore": 0,
+        "switchMarginPct": 0
+      },
+      "recommended": false,
+      "reasons": [
+        "out-of-sample Sharpe 0.44 < 0.5"
+      ],
+      "oos": {
+        "totalReturn": 0.12672481460187135,
+        "sharpe": 0.44109582780570417,
+        "maxDrawdown": 0.3130712894464476,
+        "trades": 70
+      },
+      "is": {
+        "totalReturn": -0.07121210218101215,
+        "sharpe": 0.12547950265405466
+      }
+    },
+    {
+      "params": {
+        "basket": "BTCUSDT,ETHUSDT,SOLUSDT",
+        "lookbackDays": 60,
+        "rebalanceHours": 24,
+        "allocPct": 95,
+        "driftThresholdPct": 10,
+        "minScore": 0.3,
+        "switchMarginPct": 25
+      },
+      "recommended": false,
+      "reasons": [
+        "out-of-sample Sharpe 0.42 < 0.5",
+        "out-of-sample Sharpe collapses versus in-sample"
+      ],
+      "oos": {
+        "totalReturn": 0.09603533337384906,
+        "sharpe": 0.4204082442397754,
+        "maxDrawdown": 0.1452277617465445,
+        "trades": 24
+      },
+      "is": {
+        "totalReturn": 0.7424233434623795,
+        "sharpe": 1.1857009947257522
+      }
+    },
+    {
+      "params": {
+        "basket": "BTCUSDT,ETHUSDT,SOLUSDT",
+        "lookbackDays": 60,
+        "rebalanceHours": 24,
+        "allocPct": 95,
+        "driftThresholdPct": 10,
+        "minScore": 0.3,
+        "switchMarginPct": 50
+      },
+      "recommended": false,
+      "reasons": [
+        "out-of-sample Sharpe 0.36 < 0.5",
+        "out-of-sample Sharpe collapses versus in-sample"
+      ],
+      "oos": {
+        "totalReturn": 0.0766804047623113,
+        "sharpe": 0.3622561151368221,
+        "maxDrawdown": 0.16652570683919954,
+        "trades": 22
+      },
+      "is": {
+        "totalReturn": 0.7857195947372344,
+        "sharpe": 1.2384296306387537
+      }
+    },
+    {
+      "params": {
+        "basket": "BTCUSDT,ETHUSDT,SOLUSDT",
+        "lookbackDays": 30,
+        "rebalanceHours": 24,
+        "allocPct": 95,
+        "driftThresholdPct": 10,
+        "minScore": 0,
+        "switchMarginPct": 50
+      },
+      "recommended": false,
+      "reasons": [
+        "out-of-sample Sharpe 0.28 < 0.5"
+      ],
+      "oos": {
+        "totalReturn": 0.05113271155461918,
+        "sharpe": 0.2819234314843174,
+        "maxDrawdown": 0.32673803618420083,
+        "trades": 38
+      },
+      "is": {
+        "totalReturn": -0.00448482675460915,
+        "sharpe": 0.21270992316916476
+      }
+    },
+    {
+      "params": {
+        "basket": "BTCUSDT,ETHUSDT,SOLUSDT",
+        "lookbackDays": 30,
+        "rebalanceHours": 24,
+        "allocPct": 95,
+        "driftThresholdPct": 10,
+        "minScore": 0.3,
+        "switchMarginPct": 25
+      },
+      "recommended": false,
+      "reasons": [
+        "out-of-sample Sharpe 0.22 < 0.5"
+      ],
+      "oos": {
+        "totalReturn": 0.03210267724227811,
+        "sharpe": 0.22250424435719907,
+        "maxDrawdown": 0.12867571228785968,
+        "trades": 20
+      },
+      "is": {
+        "totalReturn": -0.06199676501200935,
+        "sharpe": 0.014530478216129168
+      }
+    },
+    {
+      "params": {
+        "basket": "BTCUSDT,ETHUSDT,SOLUSDT",
+        "lookbackDays": 30,
+        "rebalanceHours": 24,
+        "allocPct": 95,
+        "driftThresholdPct": 10,
+        "minScore": 0.3,
+        "switchMarginPct": 0
+      },
+      "recommended": false,
+      "reasons": [
+        "out-of-sample Sharpe 0.08 < 0.5",
+        "out-of-sample return -0.0058 is not positive",
+        "out-of-sample Sharpe collapses versus in-sample",
+        "fees exceed gross profit"
+      ],
+      "oos": {
+        "totalReturn": -0.005771446521923851,
+        "sharpe": 0.08032980086728657,
+        "maxDrawdown": 0.1422994075504238,
+        "trades": 22
+      },
+      "is": {
+        "totalReturn": 0.11544403105936119,
+        "sharpe": 0.3737399690145608
+      }
+    }
+  ]
+}

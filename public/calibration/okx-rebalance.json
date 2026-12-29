@@ -1,0 +1,172 @@
+{
+  "venue": "okx",
+  "strategy": "rebalance",
+  "generatedAt": "2026-12-29T19:47:22.583Z",
+  "window": {
+    "from": "2024-04-04T16:00:00.000Z",
+    "split": "2025-11-25T16:00:00.000Z",
+    "to": "2026-12-29T16:00:00.000Z",
+    "bars": 1000
+  },
+  "criteria": {
+    "minTrades": 4,
+    "minSharpe": 0.5,
+    "trainFraction": 0.6
+  },
+  "verdict": "no-candidate-passed",
+  "recommendedParams": null,
+  "outOfSample": null,
+  "benchmark": {
+    "buyAndHoldOosReturn": -0.44996032886793536
+  },
+  "initialQuote": "20",
+  "takerFee": "0.001",
+  "candidates": [
+    {
+      "params": {
+        "weights": "BTC-USDT:50,ETH-USDT:50",
+        "thresholdPct": 5,
+        "checkHours": 24
+      },
+      "recommended": false,
+      "reasons": [
+        "out-of-sample Sharpe -1.07 < 0.5",
+        "out-of-sample return -0.5946 is not positive",
+        "out-of-sample Sharpe collapses versus in-sample",
+        "fees exceed gross profit"
+      ],
+      "oos": {
+        "totalReturn": -0.5946270788425246,
+        "sharpe": -1.0662713936561767,
+        "maxDrawdown": 0.6899896972119564,
+        "trades": 8
+      },
+      "is": {
+        "totalReturn": 0.0771618211760412,
+        "sharpe": 0.3414673498326205
+      }
+    },
+    {
+      "params": {
+        "weights": "BTC-USDT:50,ETH-USDT:50",
+        "thresholdPct": 10,
+        "checkHours": 24
+      },
+      "recommended": false,
+      "reasons": [
+        "only 3 out-of-sample trades (< 4)",
+        "out-of-sample Sharpe -1.10 < 0.5",
+        "out-of-sample return -0.6003 is not positive",
+        "out-of-sample Sharpe collapses versus in-sample",
+        "fees exceed gross profit"
+      ],
+      "oos": {
+        "totalReturn": -0.6003465786435047,
+        "sharpe": -1.0962279345035943,
+        "maxDrawdown": 0.6936151405685957,
+        "trades": 3
+      },
+      "is": {
+        "totalReturn": 0.0891251551490786,
+        "sharpe": 0.35554157321146435
+      }
+    },
+    {
+      "params": {
+        "weights": "BTC-USDT:50,ETH-USDT:50",
+        "thresholdPct": 20,
+        "checkHours": 24
+      },
+      "recommended": false,
+      "reasons": [
+        "only 3 out-of-sample trades (< 4)",
+        "out-of-sample Sharpe -1.10 < 0.5",
+        "out-of-sample return -0.6003 is not positive",
+        "out-of-sample Sharpe collapses versus in-sample",
+        "fees exceed gross profit"
+      ],
+      "oos": {
+        "totalReturn": -0.6003465786435047,
+        "sharpe": -1.0962279345035943,
+        "maxDrawdown": 0.6936151405685957,
+        "trades": 3
+      },
+      "is": {
+        "totalReturn": 0.19462764059961613,
+        "sharpe": 0.46688483770090816
+      }
+    },
+    {
+      "params": {
+        "weights": "BTC-USDT:34,ETH-USDT:33,SOL-USDT:33",
+        "thresholdPct": 10,
+        "checkHours": 24
+      },
+      "recommended": false,
+      "reasons": [
+        "out-of-sample Sharpe -1.13 < 0.5",
+        "out-of-sample return -0.6221 is not positive",
+        "out-of-sample Sharpe collapses versus in-sample",
+        "fees exceed gross profit"
+      ],
+      "oos": {
+        "totalReturn": -0.6220789999179114,
+        "sharpe": -1.134360062263372,
+        "maxDrawdown": 0.7093076853021079,
+        "trades": 11
+      },
+      "is": {
+        "totalReturn": -0.00565137386483916,
+        "sharpe": 0.27128140199201717
+      }
+    },
+    {
+      "params": {
+        "weights": "BTC-USDT:34,ETH-USDT:33,SOL-USDT:33",
+        "thresholdPct": 20,
+        "checkHours": 24
+      },
+      "recommended": false,
+      "reasons": [
+        "out-of-sample Sharpe -1.14 < 0.5",
+        "out-of-sample return -0.6338 is not positive",
+        "out-of-sample Sharpe collapses versus in-sample",
+        "fees exceed gross profit"
+      ],
+      "oos": {
+        "totalReturn": -0.6337726096533846,
+        "sharpe": -1.1436231360417384,
+        "maxDrawdown": 0.7188818085494986,
+        "trades": 6
+      },
+      "is": {
+        "totalReturn": -0.037459694805297206,
+        "sharpe": 0.23027338179493564
+      }
+    },
+    {
+      "params": {
+        "weights": "BTC-USDT:34,ETH-USDT:33,SOL-USDT:33",
+        "thresholdPct": 5,
+        "checkHours": 24
+      },
+      "recommended": false,
+      "reasons": [
+        "out-of-sample Sharpe -1.14 < 0.5",
+        "out-of-sample return -0.6371 is not positive",
+        "out-of-sample Sharpe collapses versus in-sample",
+        "fees exceed gross profit"
+      ],
+      "oos": {
+        "totalReturn": -0.6371246214853532,
+        "sharpe": -1.1449321176944065,
+        "maxDrawdown": 0.7208809091497499,
+        "trades": 16
+      },
+      "is": {
+        "totalReturn": 0.014156944096055613,
+        "sharpe": 0.29535802234655906
+      }
+    }
+  ]
+}

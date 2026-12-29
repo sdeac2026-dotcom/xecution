@@ -1,0 +1,243 @@
+{
+  "venue": "okx",
+  "strategy": "momentum",
+  "generatedAt": "2026-12-29T19:47:22.516Z",
+  "window": {
+    "from": "2024-04-04T16:00:00.000Z",
+    "split": "2025-11-25T16:00:00.000Z",
+    "to": "2026-12-29T16:00:00.000Z",
+    "bars": 1000
+  },
+  "criteria": {
+    "minTrades": 4,
+    "minSharpe": 0.5,
+    "trainFraction": 0.6
+  },
+  "verdict": "no-candidate-passed",
+  "recommendedParams": null,
+  "outOfSample": null,
+  "benchmark": {
+    "buyAndHoldOosReturn": -0.44996032886793536
+  },
+  "initialQuote": "20",
+  "takerFee": "0.001",
+  "candidates": [
+    {
+      "params": {
+        "basket": "BTC-USDT,ETH-USDT,SOL-USDT",
+        "lookbackDays": 30,
+        "rebalanceHours": 24,
+        "allocPct": 95,
+        "driftThresholdPct": 10,
+        "minScore": 0,
+        "switchMarginPct": 25
+      },
+      "recommended": false,
+      "reasons": [
+        "out-of-sample Sharpe 0.36 < 0.5"
+      ],
+      "oos": {
+        "totalReturn": 0.08479897461403363,
+        "sharpe": 0.3572805925494531,
+        "maxDrawdown": 0.2925589879853707,
+        "trades": 53
+      },
+      "is": {
+        "totalReturn": 0.46562432385082086,
+        "sharpe": 0.7380004310602167
+      }
+    },
+    {
+      "params": {
+        "basket": "BTC-USDT,ETH-USDT,SOL-USDT",
+        "lookbackDays": 60,
+        "rebalanceHours": 24,
+        "allocPct": 95,
+        "driftThresholdPct": 10,
+        "minScore": 0.3,
+        "switchMarginPct": 0
+      },
+      "recommended": false,
+      "reasons": [
+        "out-of-sample Sharpe 0.23 < 0.5",
+        "out-of-sample Sharpe collapses versus in-sample"
+      ],
+      "oos": {
+        "totalReturn": 0.034941087294659834,
+        "sharpe": 0.23274166161247553,
+        "maxDrawdown": 0.18682482477084483,
+        "trades": 35
+      },
+      "is": {
+        "totalReturn": 0.48709981392881696,
+        "sharpe": 0.9128133576531118
+      }
+    },
+    {
+      "params": {
+        "basket": "BTC-USDT,ETH-USDT,SOL-USDT",
+        "lookbackDays": 30,
+        "rebalanceHours": 24,
+        "allocPct": 95,
+        "driftThresholdPct": 10,
+        "minScore": 0,
+        "switchMarginPct": 0
+      },
+      "recommended": false,
+      "reasons": [
+        "out-of-sample Sharpe 0.15 < 0.5",
+        "out-of-sample return -0.0040 is not positive",
+        "out-of-sample Sharpe collapses versus in-sample",
+        "fees exceed gross profit"
+      ],
+      "oos": {
+        "totalReturn": -0.004006316334665194,
+        "sharpe": 0.1541006580857482,
+        "maxDrawdown": 0.3200361726235821,
+        "trades": 94
+      },
+      "is": {
+        "totalReturn": 0.43464727019332594,
+        "sharpe": 0.7035582422776354
+      }
+    },
+    {
+      "params": {
+        "basket": "BTC-USDT,ETH-USDT,SOL-USDT",
+        "lookbackDays": 60,
+        "rebalanceHours": 24,
+        "allocPct": 95,
+        "driftThresholdPct": 10,
+        "minScore": 0.3,
+        "switchMarginPct": 50
+      },
+      "recommended": false,
+      "reasons": [
+        "out-of-sample Sharpe 0.15 < 0.5",
+        "out-of-sample Sharpe collapses versus in-sample",
+        "fees exceed gross profit"
+      ],
+      "oos": {
+        "totalReturn": 0.01406000225407733,
+        "sharpe": 0.15350782476639524,
+        "maxDrawdown": 0.18682482477084483,
+        "trades": 28
+      },
+      "is": {
+        "totalReturn": 0.38323374879461647,
+        "sharpe": 0.7600074839778906
+      }
+    },
+    {
+      "params": {
+        "basket": "BTC-USDT,ETH-USDT,SOL-USDT",
+        "lookbackDays": 60,
+        "rebalanceHours": 24,
+        "allocPct": 95,
+        "driftThresholdPct": 10,
+        "minScore": 0.3,
+        "switchMarginPct": 25
+      },
+      "recommended": false,
+      "reasons": [
+        "out-of-sample Sharpe 0.08 < 0.5",
+        "out-of-sample return -0.0058 is not positive",
+        "out-of-sample Sharpe collapses versus in-sample",
+        "fees exceed gross profit"
+      ],
+      "oos": {
+        "totalReturn": -0.005751042846066534,
+        "sharpe": 0.08133709843309421,
+        "maxDrawdown": 0.18682482477084483,
+        "trades": 28
+      },
+      "is": {
+        "totalReturn": 0.44379373112589304,
+        "sharpe": 0.8824172317284568
+      }
+    },
+    {
+      "params": {
+        "basket": "BTC-USDT,ETH-USDT,SOL-USDT",
+        "lookbackDays": 30,
+        "rebalanceHours": 24,
+        "allocPct": 95,
+        "driftThresholdPct": 10,
+        "minScore": 0.3,
+        "switchMarginPct": 25
+      },
+      "recommended": false,
+      "reasons": [
+        "out-of-sample Sharpe -0.01 < 0.5",
+        "out-of-sample return -0.0248 is not positive",
+        "out-of-sample Sharpe collapses versus in-sample",
+        "fees exceed gross profit"
+      ],
+      "oos": {
+        "totalReturn": -0.024787466778625422,
+        "sharpe": -0.006689052999328378,
+        "maxDrawdown": 0.1216354360910662,
+        "trades": 28
+      },
+      "is": {
+        "totalReturn": 0.025834809053053576,
+        "sharpe": 0.20177356992231954
+      }
+    },
+    {
+      "params": {
+        "basket": "BTC-USDT,ETH-USDT,SOL-USDT",
+        "lookbackDays": 30,
+        "rebalanceHours": 24,
+        "allocPct": 95,
+        "driftThresholdPct": 10,
+        "minScore": 0,
+        "switchMarginPct": 50
+      },
+      "recommended": false,
+      "reasons": [
+        "out-of-sample Sharpe -0.13 < 0.5",
+        "out-of-sample return -0.1043 is not positive",
+        "out-of-sample Sharpe collapses versus in-sample",
+        "fees exceed gross profit"
+      ],
+      "oos": {
+        "totalReturn": -0.10425316742017099,
+        "sharpe": -0.12962180899002848,
+        "maxDrawdown": 0.3514090344738534,
+        "trades": 52
+      },
+      "is": {
+        "totalReturn": 0.47678088374638317,
+        "sharpe": 0.7480075475084332
+      }
+    },
+    {
+      "params": {
+        "basket": "BTC-USDT,ETH-USDT,SOL-USDT",
+        "lookbackDays": 30,
+        "rebalanceHours": 24,
+        "allocPct": 95,
+        "driftThresholdPct": 10,
+        "minScore": 0.3,
+        "switchMarginPct": 0
+      },
+      "recommended": false,
+      "reasons": [
+        "out-of-sample Sharpe -0.22 < 0.5",
+        "out-of-sample return -0.0707 is not positive",
+        "fees exceed gross profit"
+      ],
+      "oos": {
+        "totalReturn": -0.0707492936789802,
+        "sharpe": -0.21829817292966322,
+        "maxDrawdown": 0.1326875018847279,
+        "trades": 41
+      },
+      "is": {
+        "totalReturn": -0.16168474958357204,
+        "sharpe": -0.18772868502145995
+      }
+    }
+  ]
+}

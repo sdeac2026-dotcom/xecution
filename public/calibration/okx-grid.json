@@ -1,0 +1,226 @@
+{
+  "venue": "okx",
+  "strategy": "grid",
+  "generatedAt": "2026-12-29T19:47:21.860Z",
+  "window": {
+    "from": "2024-04-04T16:00:00.000Z",
+    "split": "2025-11-25T16:00:00.000Z",
+    "to": "2026-12-29T16:00:00.000Z",
+    "bars": 1000
+  },
+  "criteria": {
+    "minTrades": 4,
+    "minSharpe": 0.5,
+    "trainFraction": 0.6
+  },
+  "verdict": "no-candidate-passed",
+  "recommendedParams": null,
+  "outOfSample": null,
+  "benchmark": {
+    "buyAndHoldOosReturn": -0.44996032886793536
+  },
+  "initialQuote": "20",
+  "takerFee": "0.001",
+  "candidates": [
+    {
+      "params": {
+        "symbol": "BTC-USDT",
+        "rangePct": 25,
+        "levels": 4,
+        "capitalQuote": "20"
+      },
+      "recommended": false,
+      "reasons": [
+        "out-of-sample Sharpe -0.79 < 0.5",
+        "out-of-sample return -0.1873 is not positive",
+        "out-of-sample Sharpe collapses versus in-sample",
+        "fees exceed gross profit"
+      ],
+      "oos": {
+        "totalReturn": -0.18729853294351995,
+        "sharpe": -0.7872004749155359,
+        "maxDrawdown": 0.2505628803744627,
+        "trades": 4
+      },
+      "is": {
+        "totalReturn": 0.13791910030311993,
+        "sharpe": 1.275422215161452
+      }
+    },
+    {
+      "params": {
+        "symbol": "BTC-USDT",
+        "rangePct": 25,
+        "levels": 12,
+        "capitalQuote": "20"
+      },
+      "recommended": false,
+      "reasons": [
+        "out-of-sample Sharpe -0.92 < 0.5",
+        "out-of-sample return -0.2052 is not positive",
+        "out-of-sample Sharpe collapses versus in-sample",
+        "fees exceed gross profit"
+      ],
+      "oos": {
+        "totalReturn": -0.20515646111287988,
+        "sharpe": -0.9184892678710121,
+        "maxDrawdown": 0.25076819374024417,
+        "trades": 30
+      },
+      "is": {
+        "totalReturn": 0.1732261964586388,
+        "sharpe": 1.1756932710421208
+      }
+    },
+    {
+      "params": {
+        "symbol": "BTC-USDT",
+        "rangePct": 25,
+        "levels": 8,
+        "capitalQuote": "20"
+      },
+      "recommended": false,
+      "reasons": [
+        "out-of-sample Sharpe -0.94 < 0.5",
+        "out-of-sample return -0.2120 is not positive",
+        "out-of-sample Sharpe collapses versus in-sample",
+        "fees exceed gross profit"
+      ],
+      "oos": {
+        "totalReturn": -0.21196076155319976,
+        "sharpe": -0.9384792587166365,
+        "maxDrawdown": 0.258556582133568,
+        "trades": 10
+      },
+      "is": {
+        "totalReturn": 0.1295617439365604,
+        "sharpe": 1.5775158742737025
+      }
+    },
+    {
+      "params": {
+        "symbol": "BTC-USDT",
+        "rangePct": 8,
+        "levels": 4,
+        "capitalQuote": "20"
+      },
+      "recommended": false,
+      "reasons": [
+        "out-of-sample Sharpe -1.02 < 0.5",
+        "out-of-sample return -0.2170 is not positive",
+        "out-of-sample Sharpe collapses versus in-sample",
+        "fees exceed gross profit"
+      ],
+      "oos": {
+        "totalReturn": -0.2170278282776803,
+        "sharpe": -1.0182185884992747,
+        "maxDrawdown": 0.27840928698122,
+        "trades": 10
+      },
+      "is": {
+        "totalReturn": 0.13313614531224016,
+        "sharpe": 0.7922839369620053
+      }
+    },
+    {
+      "params": {
+        "symbol": "BTC-USDT",
+        "rangePct": 15,
+        "levels": 4,
+        "capitalQuote": "20"
+      },
+      "recommended": false,
+      "reasons": [
+        "out-of-sample Sharpe -1.03 < 0.5",
+        "out-of-sample return -0.2308 is not positive",
+        "out-of-sample Sharpe collapses versus in-sample",
+        "fees exceed gross profit"
+      ],
+      "oos": {
+        "totalReturn": -0.23082809719100006,
+        "sharpe": -1.0287703724651989,
+        "maxDrawdown": 0.2806096944699299,
+        "trades": 4
+      },
+      "is": {
+        "totalReturn": 0.15648454177663984,
+        "sharpe": 1.0620769496629714
+      }
+    },
+    {
+      "params": {
+        "symbol": "BTC-USDT",
+        "rangePct": 15,
+        "levels": 8,
+        "capitalQuote": "20"
+      },
+      "recommended": false,
+      "reasons": [
+        "out-of-sample Sharpe -1.08 < 0.5",
+        "out-of-sample return -0.2391 is not positive",
+        "out-of-sample Sharpe collapses versus in-sample",
+        "fees exceed gross profit"
+      ],
+      "oos": {
+        "totalReturn": -0.23912975205108,
+        "sharpe": -1.0754705933697668,
+        "maxDrawdown": 0.28592660494053457,
+        "trades": 12
+      },
+      "is": {
+        "totalReturn": 0.15036595279651954,
+        "sharpe": 0.8370413845711219
+      }
+    },
+    {
+      "params": {
+        "symbol": "BTC-USDT",
+        "rangePct": 15,
+        "levels": 12,
+        "capitalQuote": "20"
+      },
+      "recommended": false,
+      "reasons": [
+        "out-of-sample Sharpe -1.11 < 0.5",
+        "out-of-sample return -0.2030 is not positive",
+        "out-of-sample Sharpe collapses versus in-sample",
+        "fees exceed gross profit"
+      ],
+      "oos": {
+        "totalReturn": -0.20298089875767988,
+        "sharpe": -1.1064263276401525,
+        "maxDrawdown": 0.24422168605305739,
+        "trades": 17
+      },
+      "is": {
+        "totalReturn": 0.11162452810608059,
+        "sharpe": 0.8922561828624109
+      }
+    },
+    {
+      "params": {
+        "symbol": "BTC-USDT",
+        "rangePct": 8,
+        "levels": 8,
+        "capitalQuote": "20"
+      },
+      "recommended": false,
+      "reasons": [
+        "out-of-sample Sharpe -1.17 < 0.5",
+        "out-of-sample return -0.1885 is not positive",
+        "out-of-sample Sharpe collapses versus in-sample",
+        "fees exceed gross profit"
+      ],
+      "oos": {
+        "totalReturn": -0.18845385544720017,
+        "sharpe": -1.1675084703424188,
+        "maxDrawdown": 0.23299982229162342,
+        "trades": 15
+      },
+      "is": {
+        "totalReturn": 0.14456791077647968,
+        "sharpe": 0.6731401282412249
+      }
+    }
+  ]
+}

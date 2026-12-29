@@ -1,0 +1,234 @@
+{
+  "venue": "okx",
+  "strategy": "dca",
+  "generatedAt": "2026-12-29T19:47:21.680Z",
+  "window": {
+    "from": "2024-04-04T16:00:00.000Z",
+    "split": "2025-11-25T16:00:00.000Z",
+    "to": "2026-12-29T16:00:00.000Z",
+    "bars": 1000
+  },
+  "criteria": {
+    "minTrades": 4,
+    "minSharpe": 0.5,
+    "trainFraction": 0.6
+  },
+  "verdict": "no-candidate-passed",
+  "recommendedParams": null,
+  "outOfSample": null,
+  "benchmark": {
+    "buyAndHoldOosReturn": -0.44996032886793536
+  },
+  "initialQuote": "20",
+  "takerFee": "0.001",
+  "candidates": [
+    {
+      "params": {
+        "symbol": "BTC-USDT",
+        "quoteQty": "2",
+        "everyHours": 72,
+        "takeProfitPct": 2,
+        "maxLots": 5
+      },
+      "recommended": false,
+      "reasons": [
+        "out-of-sample Sharpe -1.38 < 0.5",
+        "out-of-sample return -0.2732 is not positive",
+        "out-of-sample Sharpe collapses versus in-sample",
+        "fees exceed gross profit"
+      ],
+      "oos": {
+        "totalReturn": -0.2731690951081345,
+        "sharpe": -1.3770819814373862,
+        "maxDrawdown": 0.30548641057215686,
+        "trades": 19
+      },
+      "is": {
+        "totalReturn": 0.16382182346608642,
+        "sharpe": 0.6085693015814488
+      }
+    },
+    {
+      "params": {
+        "symbol": "BTC-USDT",
+        "quoteQty": "2",
+        "everyHours": 72,
+        "takeProfitPct": 5,
+        "maxLots": 5
+      },
+      "recommended": false,
+      "reasons": [
+        "out-of-sample Sharpe -1.42 < 0.5",
+        "out-of-sample return -0.2801 is not positive",
+        "out-of-sample Sharpe collapses versus in-sample",
+        "fees exceed gross profit"
+      ],
+      "oos": {
+        "totalReturn": -0.2801246454270545,
+        "sharpe": -1.4158214822618103,
+        "maxDrawdown": 0.31394370259293547,
+        "trades": 11
+      },
+      "is": {
+        "totalReturn": 0.12134941638162422,
+        "sharpe": 0.4578867236201433
+      }
+    },
+    {
+      "params": {
+        "symbol": "BTC-USDT",
+        "quoteQty": "2",
+        "everyHours": 72,
+        "takeProfitPct": 3,
+        "maxLots": 5
+      },
+      "recommended": false,
+      "reasons": [
+        "out-of-sample Sharpe -1.43 < 0.5",
+        "out-of-sample return -0.2827 is not positive",
+        "out-of-sample Sharpe collapses versus in-sample",
+        "fees exceed gross profit"
+      ],
+      "oos": {
+        "totalReturn": -0.28266260267304866,
+        "sharpe": -1.4323405438829764,
+        "maxDrawdown": 0.3126463632200164,
+        "trades": 13
+      },
+      "is": {
+        "totalReturn": 0.12713396489974538,
+        "sharpe": 0.48278466020440086
+      }
+    },
+    {
+      "params": {
+        "symbol": "BTC-USDT",
+        "quoteQty": "2",
+        "everyHours": 24,
+        "takeProfitPct": 5,
+        "maxLots": 5
+      },
+      "recommended": false,
+      "reasons": [
+        "out-of-sample Sharpe -1.44 < 0.5",
+        "out-of-sample return -0.2807 is not positive",
+        "out-of-sample Sharpe collapses versus in-sample",
+        "fees exceed gross profit"
+      ],
+      "oos": {
+        "totalReturn": -0.2807063138336138,
+        "sharpe": -1.4365045145149513,
+        "maxDrawdown": 0.32616026805387854,
+        "trades": 13
+      },
+      "is": {
+        "totalReturn": 0.13639516480730607,
+        "sharpe": 0.5271869539912966
+      }
+    },
+    {
+      "params": {
+        "symbol": "BTC-USDT",
+        "quoteQty": "1",
+        "everyHours": 72,
+        "takeProfitPct": 2,
+        "maxLots": 5
+      },
+      "recommended": false,
+      "reasons": [
+        "out-of-sample Sharpe -1.44 < 0.5",
+        "out-of-sample return -0.1366 is not positive",
+        "out-of-sample Sharpe collapses versus in-sample",
+        "fees exceed gross profit"
+      ],
+      "oos": {
+        "totalReturn": -0.13655189818458147,
+        "sharpe": -1.4417260820557083,
+        "maxDrawdown": 0.15361639035064167,
+        "trades": 19
+      },
+      "is": {
+        "totalReturn": 0.08189382933349698,
+        "sharpe": 0.5620846680382632
+      }
+    },
+    {
+      "params": {
+        "symbol": "BTC-USDT",
+        "quoteQty": "2",
+        "everyHours": 24,
+        "takeProfitPct": 2,
+        "maxLots": 5
+      },
+      "recommended": false,
+      "reasons": [
+        "out-of-sample Sharpe -1.47 < 0.5",
+        "out-of-sample return -0.2857 is not positive",
+        "out-of-sample Sharpe collapses versus in-sample",
+        "fees exceed gross profit"
+      ],
+      "oos": {
+        "totalReturn": -0.28572340442089494,
+        "sharpe": -1.4747539701383965,
+        "maxDrawdown": 0.32272425418846706,
+        "trades": 19
+      },
+      "is": {
+        "totalReturn": 0.09889275830171118,
+        "sharpe": 0.41675331552193284
+      }
+    },
+    {
+      "params": {
+        "symbol": "BTC-USDT",
+        "quoteQty": "1",
+        "everyHours": 72,
+        "takeProfitPct": 5,
+        "maxLots": 5
+      },
+      "recommended": false,
+      "reasons": [
+        "out-of-sample Sharpe -1.48 < 0.5",
+        "out-of-sample return -0.1400 is not positive",
+        "out-of-sample Sharpe collapses versus in-sample",
+        "fees exceed gross profit"
+      ],
+      "oos": {
+        "totalReturn": -0.14001071650299524,
+        "sharpe": -1.4820398816415052,
+        "maxDrawdown": 0.1580854513987786,
+        "trades": 11
+      },
+      "is": {
+        "totalReturn": 0.060356178364475044,
+        "sharpe": 0.4527979953556229
+      }
+    },
+    {
+      "params": {
+        "symbol": "BTC-USDT",
+        "quoteQty": "2",
+        "everyHours": 24,
+        "takeProfitPct": 3,
+        "maxLots": 5
+      },
+      "recommended": false,
+      "reasons": [
+        "out-of-sample Sharpe -1.49 < 0.5",
+        "out-of-sample return -0.2884 is not positive",
+        "out-of-sample Sharpe collapses versus in-sample",
+        "fees exceed gross profit"
+      ],
+      "oos": {
+        "totalReturn": -0.2884034287662185,
+        "sharpe": -1.4860566255038004,
+        "maxDrawdown": 0.3267291553867494,
+        "trades": 15
+      },
+      "is": {
+        "totalReturn": 0.10399623576102823,
+        "sharpe": 0.430344546722129
+      }
+    }
+  ]
+}

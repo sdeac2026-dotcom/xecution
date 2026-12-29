@@ -1,0 +1,177 @@
+{
+  "venue": "binance",
+  "strategy": "grid",
+  "generatedAt": "2026-12-29T19:47:22.896Z",
+  "window": {
+    "from": "2024-04-04T00:00:00.000Z",
+    "split": "2025-11-25T00:00:00.000Z",
+    "to": "2026-12-29T00:00:00.000Z",
+    "bars": 1000
+  },
+  "criteria": {
+    "minTrades": 4,
+    "minSharpe": 0.5,
+    "trainFraction": 0.6
+  },
+  "verdict": "no-candidate-passed",
+  "recommendedParams": null,
+  "outOfSample": null,
+  "benchmark": {
+    "buyAndHoldOosReturn": -0.45258541951947795
+  },
+  "initialQuote": "20",
+  "takerFee": "0.001",
+  "candidates": [
+    {
+      "params": {
+        "symbol": "BTCUSDT",
+        "rangePct": 15,
+        "levels": 4,
+        "capitalQuote": "20"
+      },
+      "recommended": false,
+      "reasons": [
+        "only 0 out-of-sample trades (< 4)",
+        "out-of-sample Sharpe 0.00 < 0.5",
+        "out-of-sample return 0.0000 is not positive"
+      ],
+      "oos": {
+        "totalReturn": 0,
+        "sharpe": 0,
+        "maxDrawdown": 0,
+        "trades": 0
+      },
+      "is": {
+        "totalReturn": 0,
+        "sharpe": 0
+      }
+    },
+    {
+      "params": {
+        "symbol": "BTCUSDT",
+        "rangePct": 25,
+        "levels": 4,
+        "capitalQuote": "20"
+      },
+      "recommended": false,
+      "reasons": [
+        "only 0 out-of-sample trades (< 4)",
+        "out-of-sample Sharpe 0.00 < 0.5",
+        "out-of-sample return 0.0000 is not positive",
+        "out-of-sample Sharpe collapses versus in-sample"
+      ],
+      "oos": {
+        "totalReturn": 0,
+        "sharpe": 0,
+        "maxDrawdown": 0,
+        "trades": 0
+      },
+      "is": {
+        "totalReturn": 0.06068150309000009,
+        "sharpe": 1.2105361372999122
+      }
+    },
+    {
+      "params": {
+        "symbol": "BTCUSDT",
+        "rangePct": 25,
+        "levels": 3,
+        "capitalQuote": "20"
+      },
+      "recommended": false,
+      "reasons": [
+        "only 2 out-of-sample trades (< 4)",
+        "out-of-sample Sharpe -1.00 < 0.5",
+        "out-of-sample return -0.3132 is not positive",
+        "out-of-sample Sharpe collapses versus in-sample",
+        "fees exceed gross profit"
+      ],
+      "oos": {
+        "totalReturn": -0.3132251809400002,
+        "sharpe": -1.003885941866219,
+        "maxDrawdown": 0.3658988316616797,
+        "trades": 2
+      },
+      "is": {
+        "totalReturn": 0.19024421469999986,
+        "sharpe": 0.8692905383539
+      }
+    },
+    {
+      "params": {
+        "symbol": "BTCUSDT",
+        "rangePct": 8,
+        "levels": 3,
+        "capitalQuote": "20"
+      },
+      "recommended": false,
+      "reasons": [
+        "out-of-sample Sharpe -1.16 < 0.5",
+        "out-of-sample return -0.3174 is not positive",
+        "out-of-sample Sharpe collapses versus in-sample",
+        "fees exceed gross profit"
+      ],
+      "oos": {
+        "totalReturn": -0.3174294618,
+        "sharpe": -1.1574202680087633,
+        "maxDrawdown": 0.37348953622393555,
+        "trades": 4
+      },
+      "is": {
+        "totalReturn": 0.1256937610200004,
+        "sharpe": 0.5454459229281944
+      }
+    },
+    {
+      "params": {
+        "symbol": "BTCUSDT",
+        "rangePct": 15,
+        "levels": 3,
+        "capitalQuote": "20"
+      },
+      "recommended": false,
+      "reasons": [
+        "only 2 out-of-sample trades (< 4)",
+        "out-of-sample Sharpe -1.16 < 0.5",
+        "out-of-sample return -0.3411 is not positive",
+        "out-of-sample Sharpe collapses versus in-sample",
+        "fees exceed gross profit"
+      ],
+      "oos": {
+        "totalReturn": -0.341124952935,
+        "sharpe": -1.158060840915934,
+        "maxDrawdown": 0.3842984074135145,
+        "trades": 2
+      },
+      "is": {
+        "totalReturn": 0.20171677476000038,
+        "sharpe": 0.8832647021359202
+      }
+    },
+    {
+      "params": {
+        "symbol": "BTCUSDT",
+        "rangePct": 8,
+        "levels": 4,
+        "capitalQuote": "20"
+      },
+      "recommended": false,
+      "reasons": [
+        "only 1 out-of-sample trades (< 4)",
+        "out-of-sample Sharpe -1.25 < 0.5",
+        "out-of-sample return -0.1328 is not positive",
+        "fees exceed gross profit"
+      ],
+      "oos": {
+        "totalReturn": -0.13284563745,
+        "sharpe": -1.253761385506909,
+        "maxDrawdown": 0.15537131853514252,
+        "trades": 1
+      },
+      "is": {
+        "totalReturn": 0,
+        "sharpe": 0
+      }
+    }
+  ]
+}
