@@ -157,7 +157,7 @@ Contributions welcome — see [CONTRIBUTING.md](CONTRIBUTING.md). Please open an
 
 - The node is a browser tab: closing it, sleeping the device or throttling in the background stops execution. Browsers throttle hidden tabs; keep Xecution visible while it runs.
 - Backtests use OHLC candles with conservative fills; they do not model queue position, partial fills or intra-bar paths.
-- Two venues, spot only, no leverage. More venues can be added by implementing `ExchangeAdapter`.
+- Two venues, spot only, no leverage. A new venue is added by implementing the `ExchangeAdapter` interface (one adapter per venue) — **and only if the venue can be reached from a browser**: signed REST that CORS-blocks browsers is usable only when the venue also offers WebSocket order entry (as Binance does); a venue that blocks every browser transport cannot be traded by a no-server node at all, because a relay would have to hold your keys — which this design refuses. The *Connect* pre-flight decides this per venue, live, before you create any key.
 - Venue availability and regulations differ by country. You are responsible for using venues that are legal where you live and for your own taxes.
 
 ## License
