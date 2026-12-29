@@ -1,7 +1,7 @@
 {
   "venue": "okx",
   "strategy": "rebalance",
-  "generatedAt": "2026-12-29T19:47:22.583Z",
+  "generatedAt": "2026-12-29T21:11:39.808Z",
   "window": {
     "from": "2024-04-04T16:00:00.000Z",
     "split": "2025-11-25T16:00:00.000Z",
@@ -17,7 +17,7 @@
   "recommendedParams": null,
   "outOfSample": null,
   "benchmark": {
-    "buyAndHoldOosReturn": -0.44996032886793536
+    "buyAndHoldOosReturn": -0.44713160466854485
   },
   "initialQuote": "20",
   "takerFee": "0.001",
@@ -30,14 +30,14 @@
       },
       "recommended": false,
       "reasons": [
-        "out-of-sample Sharpe -1.07 < 0.5",
-        "out-of-sample return -0.5946 is not positive",
+        "out-of-sample Sharpe -1.06 < 0.5",
+        "out-of-sample return -0.5923 is not positive",
         "out-of-sample Sharpe collapses versus in-sample",
         "fees exceed gross profit"
       ],
       "oos": {
-        "totalReturn": -0.5946270788425246,
-        "sharpe": -1.0662713936561767,
+        "totalReturn": -0.5923036868425247,
+        "sharpe": -1.0579492133758217,
         "maxDrawdown": 0.6899896972119564,
         "trades": 8
       },
@@ -55,14 +55,14 @@
       "recommended": false,
       "reasons": [
         "only 3 out-of-sample trades (< 4)",
-        "out-of-sample Sharpe -1.10 < 0.5",
-        "out-of-sample return -0.6003 is not positive",
+        "out-of-sample Sharpe -1.09 < 0.5",
+        "out-of-sample return -0.5981 is not positive",
         "out-of-sample Sharpe collapses versus in-sample",
         "fees exceed gross profit"
       ],
       "oos": {
-        "totalReturn": -0.6003465786435047,
-        "sharpe": -1.0962279345035943,
+        "totalReturn": -0.5980778256435046,
+        "sharpe": -1.0879404687612122,
         "maxDrawdown": 0.6936151405685957,
         "trades": 3
       },
@@ -80,14 +80,14 @@
       "recommended": false,
       "reasons": [
         "only 3 out-of-sample trades (< 4)",
-        "out-of-sample Sharpe -1.10 < 0.5",
-        "out-of-sample return -0.6003 is not positive",
+        "out-of-sample Sharpe -1.09 < 0.5",
+        "out-of-sample return -0.5981 is not positive",
         "out-of-sample Sharpe collapses versus in-sample",
         "fees exceed gross profit"
       ],
       "oos": {
-        "totalReturn": -0.6003465786435047,
-        "sharpe": -1.0962279345035943,
+        "totalReturn": -0.5980778256435046,
+        "sharpe": -1.0879404687612122,
         "maxDrawdown": 0.6936151405685957,
         "trades": 3
       },
@@ -105,13 +105,13 @@
       "recommended": false,
       "reasons": [
         "out-of-sample Sharpe -1.13 < 0.5",
-        "out-of-sample return -0.6221 is not positive",
+        "out-of-sample return -0.6198 is not positive",
         "out-of-sample Sharpe collapses versus in-sample",
         "fees exceed gross profit"
       ],
       "oos": {
-        "totalReturn": -0.6220789999179114,
-        "sharpe": -1.134360062263372,
+        "totalReturn": -0.6198304729179114,
+        "sharpe": -1.1259326966683265,
         "maxDrawdown": 0.7093076853021079,
         "trades": 11
       },
@@ -129,13 +129,13 @@
       "recommended": false,
       "reasons": [
         "out-of-sample Sharpe -1.14 < 0.5",
-        "out-of-sample return -0.6338 is not positive",
+        "out-of-sample return -0.6316 is not positive",
         "out-of-sample Sharpe collapses versus in-sample",
         "fees exceed gross profit"
       ],
       "oos": {
-        "totalReturn": -0.6337726096533846,
-        "sharpe": -1.1436231360417384,
+        "totalReturn": -0.6316212366533845,
+        "sharpe": -1.1354659107230345,
         "maxDrawdown": 0.7188818085494986,
         "trades": 6
       },
@@ -153,13 +153,13 @@
       "recommended": false,
       "reasons": [
         "out-of-sample Sharpe -1.14 < 0.5",
-        "out-of-sample return -0.6371 is not positive",
+        "out-of-sample return -0.6350 is not positive",
         "out-of-sample Sharpe collapses versus in-sample",
         "fees exceed gross profit"
       ],
       "oos": {
-        "totalReturn": -0.6371246214853532,
-        "sharpe": -1.1449321176944065,
+        "totalReturn": -0.6349715194853531,
+        "sharpe": -1.1367531105753914,
         "maxDrawdown": 0.7208809091497499,
         "trades": 16
       },

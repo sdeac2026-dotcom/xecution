@@ -35,15 +35,21 @@ function load(venue: VenueId, symbol: string): Candle[] | null {
   return f.candles.map(([t, o, h, l, c, v]) => ({ t: t!, o: o!, h: h!, l: l!, c: c!, v: v! }));
 }
 
+/** Conservative instrument defaults used when the venue API is unreachable or omits a symbol. */
+function fallbackInstruments(venue: VenueId, symbols: string[]): Record<string, Instrument> {
+  const map: Record<string, Instrument> = {};
+  for (const s of symbols) {
+    map[s] = { venue, symbol: s, base: s.split(/[-/]/)[0]!, quote: 'USDT', tickSize: '0.01', stepSize: '0.000001', minQty: '0.000001', minNotional: venue === 'binance' ? '5' : '0', makerFee: '0.001', takerFee: '0.001' };
+  }
+  return map;
+}
+
 async function instruments(venue: VenueId, symbols: string[]): Promise<Record<string, Instrument>> {
   const adapter = venue === 'okx' ? new OkxAdapter() : new BinanceAdapter();
   const list = await adapter.loadInstruments(symbols);
-  const map: Record<string, Instrument> = {};
-  for (const i of list) map[i.symbol] = i;
   // Make sure every requested symbol exists even if the venue listing changed.
-  for (const s of symbols) {
-    if (!map[s]) map[s] = { venue, symbol: s, base: s.split(/[-/]/)[0]!, quote: 'USDT', tickSize: '0.01', stepSize: '0.000001', minQty: '0.000001', minNotional: venue === 'binance' ? '5' : '0', makerFee: '0.001', takerFee: '0.001' };
-  }
+  const map = fallbackInstruments(venue, symbols);
+  for (const i of list) map[i.symbol] = i;
   return map;
 }
 
@@ -80,7 +86,15 @@ async function main(): Promise<void> {
       summary.push(`${venue}: no candle data, skipped`);
       continue;
     }
-    const insts = await instruments(venue, available);
+    let insts: Record<string, Instrument>;
+    try {
+      insts = await instruments(venue, available);
+    } catch (err) {
+      // Venue API unreachable from here (e.g. Binance geo-blocks GitHub runners).
+      // Candles are local; conservative defaults keep calibration going.
+      summary.push(`${venue}: instruments unavailable (${err instanceof Error ? err.message : String(err)}) — using defaults`);
+      insts = fallbackInstruments(venue, available);
+    }
     mkdirSync(OUT, { recursive: true });
     for (const kind of Object.keys(grids(venue)) as StrategyKind[]) {
       const grid = grids(venue)[kind]!;

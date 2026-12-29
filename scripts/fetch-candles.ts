@@ -99,17 +99,24 @@ function merge(existing: CandleFile | undefined, rows: CandleRow[]): CandleRow[]
 async function main(): Promise<void> {
   for (const [venue, cfg] of Object.entries(UNIVERSE)) {
     if (onlyVenue && venue !== onlyVenue) continue;
-    for (const symbol of cfg.symbols) {
-      for (const interval of cfg.intervals) {
-        const rows = venue === 'binance' ? await binanceCandles(symbol, interval, bars) : await okxCandles(symbol, interval, bars);
-        const file = join(OUT, venue, symbol, `${interval.toLowerCase()}.json`);
-        const existing = existsSync(file) ? (JSON.parse(readFileSync(file, 'utf8')) as CandleFile) : undefined;
-        const candles = merge(existing, rows);
-        mkdirSync(dirname(file), { recursive: true });
-        writeFileSync(file, JSON.stringify({ venue, symbol, interval, fetchedAt: new Date().toISOString(), candles } satisfies CandleFile));
-        console.log(`${venue} ${symbol} ${interval}: ${candles.length} candles (${rows.length} fetched)`);
-        await new Promise((r) => setTimeout(r, 250));
+    try {
+      for (const symbol of cfg.symbols) {
+        for (const interval of cfg.intervals) {
+          const rows = venue === 'binance' ? await binanceCandles(symbol, interval, bars) : await okxCandles(symbol, interval, bars);
+          const file = join(OUT, venue, symbol, `${interval.toLowerCase()}.json`);
+          const existing = existsSync(file) ? (JSON.parse(readFileSync(file, 'utf8')) as CandleFile) : undefined;
+          const candles = merge(existing, rows);
+          mkdirSync(dirname(file), { recursive: true });
+          writeFileSync(file, JSON.stringify({ venue, symbol, interval, fetchedAt: new Date().toISOString(), candles } satisfies CandleFile));
+          console.log(`${venue} ${symbol} ${interval}: ${candles.length} candles (${rows.length} fetched)`);
+          await new Promise((r) => setTimeout(r, 250));
+        }
       }
+    } catch (err) {
+      // A venue can be unreachable from where this runs — e.g. Binance
+      // geo-blocks GitHub-hosted runners (HTTP 451). Keep existing data and
+      // continue with the other venues so the nightly calibration stays green.
+      console.warn(`${venue}: fetch failed — ${err instanceof Error ? err.message : String(err)}; venue skipped, existing data kept`);
     }
   }
 }

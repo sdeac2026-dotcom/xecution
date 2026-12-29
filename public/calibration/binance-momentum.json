@@ -1,7 +1,7 @@
 {
   "venue": "binance",
   "strategy": "momentum",
-  "generatedAt": "2026-12-29T19:47:23.448Z",
+  "generatedAt": "2026-12-29T21:11:40.640Z",
   "window": {
     "from": "2024-04-04T00:00:00.000Z",
     "split": "2025-11-25T00:00:00.000Z",
@@ -32,7 +32,7 @@
     "stressedReturn": 0.21382808337817782
   },
   "benchmark": {
-    "buyAndHoldOosReturn": -0.45258541951947795
+    "buyAndHoldOosReturn": -0.4495704244342106
   },
   "initialQuote": "20",
   "takerFee": "0.001",
@@ -98,8 +98,8 @@
         "out-of-sample Sharpe 0.44 < 0.5"
       ],
       "oos": {
-        "totalReturn": 0.12672481460187135,
-        "sharpe": 0.44109582780570417,
+        "totalReturn": 0.12674381460187134,
+        "sharpe": 0.4411341429292921,
         "maxDrawdown": 0.3130712894464476,
         "trades": 70
       },
@@ -223,13 +223,13 @@
       "recommended": false,
       "reasons": [
         "out-of-sample Sharpe 0.08 < 0.5",
-        "out-of-sample return -0.0058 is not positive",
+        "out-of-sample return -0.0057 is not positive",
         "out-of-sample Sharpe collapses versus in-sample",
         "fees exceed gross profit"
       ],
       "oos": {
-        "totalReturn": -0.005771446521923851,
-        "sharpe": 0.08032980086728657,
+        "totalReturn": -0.0057217465219236985,
+        "sharpe": 0.08051951630777072,
         "maxDrawdown": 0.1422994075504238,
         "trades": 22
       },
