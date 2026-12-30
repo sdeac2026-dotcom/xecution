@@ -1,7 +1,7 @@
 {
   "venue": "okx",
   "strategy": "momentum",
-  "generatedAt": "2026-12-29T21:11:39.741Z",
+  "generatedAt": "2026-12-30T08:47:45.146Z",
   "window": {
     "from": "2024-04-04T16:00:00.000Z",
     "split": "2025-11-25T16:00:00.000Z",
@@ -17,7 +17,7 @@
   "recommendedParams": null,
   "outOfSample": null,
   "benchmark": {
-    "buyAndHoldOosReturn": -0.44713160466854485
+    "buyAndHoldOosReturn": -0.43963548554015985
   },
   "initialQuote": "20",
   "takerFee": "0.001",
