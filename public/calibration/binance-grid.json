@@ -1,7 +1,7 @@
 {
   "venue": "binance",
   "strategy": "grid",
-  "generatedAt": "2026-12-30T08:47:45.338Z",
+  "generatedAt": "2026-12-31T08:44:34.889Z",
   "window": {
     "from": "2024-04-04T00:00:00.000Z",
     "split": "2025-11-25T00:00:00.000Z",
