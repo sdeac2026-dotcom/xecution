@@ -1,7 +1,7 @@
 {
   "venue": "binance",
   "strategy": "rebalance",
-  "generatedAt": "2027-01-01T08:59:36.778Z",
+  "generatedAt": "2027-01-02T08:38:56.406Z",
   "window": {
     "from": "2024-04-04T00:00:00.000Z",
     "split": "2025-11-25T00:00:00.000Z",
